@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="AttendEase_banner.png" width="100%" alt="AttendEase Project Banner">
+</div>
+
+<div align="center">
 
 # AttendEase
 ### Smart RFID-Based Classroom Attendance System
