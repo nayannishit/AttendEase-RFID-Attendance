@@ -113,6 +113,14 @@ AttendEase explores an automated, contactless RFID-based approach to simplify th
 | `Project_Report.docx` | Detailed project report |
 | `Project Report.pptx` | Project presentation |
 
+## Circuit Diagram
+
+<div align="center">
+  <img src="Circuit_Diagram.png" width="90%" alt="AttendEase Circuit Diagram">
+</div>
+
+---
+
 ## Implementation Notes
 
 The submitted academic project report documents the OLED-only configuration of AttendEase.
